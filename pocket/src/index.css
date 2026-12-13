@@ -1,0 +1,28 @@
+:root{
+  --bg:#f3f1ee;--surface:#ffffff;--surface-2:#f8f7f4;--surface-3:#efece8;
+  --ink:#1a1920;--ink-2:#55535e;--ink-3:#8c8a95;--line:rgba(26,25,32,.08);--line-strong:rgba(26,25,32,.15);
+  --accent:#5a4bf0;--accent-2:#8b5cf6;--accent-ink:#fff;--accent-soft:rgba(90,75,240,.10);--accent-text:#4a3bd8;
+  --ok:#139a5b;--ok-soft:rgba(19,154,91,.12);--warn:#c27408;--warn-soft:rgba(194,116,8,.13);--err:#d23a3a;--err-soft:rgba(210,58,58,.11);
+  --shadow-sm:0 1px 2px rgba(20,18,40,.05),0 1px 1px rgba(20,18,40,.03);
+  --shadow:0 12px 32px -14px rgba(30,24,80,.22),0 2px 6px rgba(20,18,40,.05);
+  --shadow-lg:0 24px 60px -20px rgba(30,24,80,.35);
+  --radius:22px;--radius-sm:14px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
+  color-scheme:light dark;font-family:var(--font);color:var(--ink);background:var(--bg);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-synthesis:none;-webkit-tap-highlight-color:transparent
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f0f13;--surface:#18181f;--surface-2:#1f1f28;--surface-3:#272731;
+  --ink:#f2f1f7;--ink-2:#b5b3bf;--ink-3:#7f7d8a;--line:rgba(255,255,255,.07);--line-strong:rgba(255,255,255,.13);
+  --accent:#7d6dff;--accent-2:#a47bff;--accent-soft:rgba(125,109,255,.16);--accent-text:#a99dff;
+  --ok:#34d17f;--ok-soft:rgba(52,209,127,.14);--warn:#f0a63a;--warn-soft:rgba(240,166,58,.14);--err:#ff6b6b;--err-soft:rgba(255,107,107,.13);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3);--shadow:0 14px 34px -16px rgba(0,0,0,.6);--shadow-lg:0 24px 60px -20px rgba(0,0,0,.7)
+}}
+*{box-sizing:border-box}
+html,body,#root{margin:0;min-width:320px;min-height:100%;background:var(--bg)}
+body{min-height:100vh;min-height:100dvh;overscroll-behavior-y:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+button:disabled{cursor:default}
+::selection{background:var(--accent-soft)}

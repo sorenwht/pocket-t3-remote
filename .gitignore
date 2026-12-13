@@ -1,0 +1,17 @@
+/.release/
+/release/
+node_modules/
+dist/
+.vite/
+.gradle/
+/pocket/android/build/
+/pocket/android/app/build/
+.env
+.env.*
+!.env.example
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log

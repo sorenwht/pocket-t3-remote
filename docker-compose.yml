@@ -1,0 +1,27 @@
+services:
+  relay:
+    build: ./relay
+    environment:
+      PORT: 8080
+      PAIRING_SECRET: ${PAIRING_SECRET:?Set PAIRING_SECRET in .env}
+    restart: unless-stopped
+  web:
+    build: ./pocket
+    depends_on: [relay]
+    environment:
+      RELAY_HOST: relay
+    restart: unless-stopped
+  caddy:
+    image: caddy:2-alpine
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [web]
+    restart: unless-stopped
+volumes:
+  caddy_data:
+  caddy_config:

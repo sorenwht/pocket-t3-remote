@@ -1,0 +1,4 @@
+.shiny-text{--shine-base:rgba(255,255,255,.62);--shine-hi:#fff;display:inline-block;color:transparent;background-image:linear-gradient(110deg,var(--shine-base) 38%,var(--shine-hi) 50%,var(--shine-base) 62%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;animation:shiny-text-move 2.6s linear infinite}
+.shiny-text.disabled{animation:none;background-position:100% 0}
+@keyframes shiny-text-move{0%{background-position:100% 0}100%{background-position:-120% 0}}
+@media (prefers-reduced-motion:reduce){.shiny-text{animation:none}}
